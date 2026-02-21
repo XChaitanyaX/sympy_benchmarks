@@ -1,7 +1,7 @@
 SymPy's Benchmark Suite
 -----------------------
 
-|airspeedvelocity| |image1|
+|airspeedvelocity| |image1| |CodSpeed|
 
 This is the benchmark suite for
 `SymPy <http://github.com/sympy/sympy>`__.
@@ -146,7 +146,7 @@ or all the merge commits to the master branch since some tag:
        $ git rev-list --merges sympy-1.0..HEAD
 
 Creating and viewing the HTML report
-^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 Use ``asv publish`` command to create an HTML report.
 
@@ -165,3 +165,5 @@ for additional information.
    :target: http://hera.physchem.kth.se/~sympy_asv
 .. |image1| image:: https://travis-ci.org/sympy/sympy_benchmarks.png?branch=master
    :target: http://hera.physchem.kth.se/~sympy_asv
+.. |CodSpeed| image:: https://img.shields.io/endpoint?url=https://codspeed.io/badge.json
+   :target: https://codspeed.io/XChaitanyaX/sympy_benchmarks?utm_source=badge
